@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-ai-chat",
+  "name": "AI Chat",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Multi-agent AI chat sidebar powered by OpenRouter.",
+  "author": "ArjunKrish7356",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Plugin runtime data (contains your OpenRouter API key — never commit)
+data.json
+
+# OS / editor cruft
+.DS_Store
+*.log
